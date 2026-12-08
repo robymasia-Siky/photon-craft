@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+*.log
+*.npz
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.mp4
+*.mov
